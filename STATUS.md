@@ -8,7 +8,7 @@
 | Kaggle Learn: Python | completed, repository exists | https://github.com/YoussefAxiom/kaggle-python |
 | Kaggle Learn: Intro to Machine Learning | completed, repository exists | https://github.com/YoussefAxiom/kaggle-intro-machine-learning |
 | Kaggle Learn: Intermediate Machine Learning | completed, repository exists | https://github.com/YoussefAxiom/kaggle-intermediate-machine-learning |
-| Kaggle Learn: Pandas | in progress, no repository yet | — |
+| Kaggle Learn: Pandas | completed, repository exists | https://github.com/YoussefAxiom/kaggle-pandas-walkthrough |
 
 ## What "completed" means here
 
