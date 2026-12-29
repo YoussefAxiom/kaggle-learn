@@ -29,3 +29,9 @@ The exact status of every row, and what "completed" means here, is in [STATUS.md
 | Pandas | شغال | مفيش ريبو لسه؛ بيتعمل أول ما الكورس يخلص، فالفهرس مايشاورش على ريبو نصّه مبني |
 
 حالة كل صف بالتفصيل، ومعنى "مكتمل" هنا، في [STATUS.md](STATUS.md).
+
+## Interview question
+
+**An index repository can lie quietly. What keeps this one honest?**
+
+Every row points at a repository that either exists with its code and certificate or does not exist at all, and the row says which. Pandas is listed as in progress with no repository, on purpose: an index that lists a repository before it exists is a broken link pretending to be a plan. The status file is the second check - it repeats each row with the evidence that backs it.
