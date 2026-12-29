@@ -17,3 +17,12 @@ The course was finished on Kaggle, and the linked repository holds the project b
 ## Why this repository holds no notebooks
 
 It briefly did: four worked notebooks written for this repository. Three of them duplicated the per-course repositories that already existed, so they were removed rather than kept as a second source of truth. The history still has them.
+
+## Mastery
+
+| level | state | evidence |
+| --- | --- | --- |
+| Uploaded | done | this index plus three per-course repositories |
+| Explained | done | the README says what each course's repository actually contains |
+| Practiced | done | three courses finished with code, run output and certificate |
+| Mastered | **not claimed** | would need the Pandas course finished and a fourth project written without the course beside it |
