@@ -14,6 +14,10 @@
 
 The course was finished on Kaggle, and the linked repository holds the project built for it: code, a real run output, and the certificate file. The index itself holds no code, on purpose, so there is one place per course and not two.
 
+## What CI checks
+
+`check_index.py` requests every repository this index links to and fails on a 404, and it fails if a course row is missing. Nothing here executes a notebook, because there is no notebook in this repository.
+
 ## Why this repository holds no notebooks
 
 It briefly did: four worked notebooks written for this repository. Three of them duplicated the per-course repositories that already existed, so they were removed rather than kept as a second source of truth. The history still has them.
