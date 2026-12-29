@@ -1,49 +1,31 @@
-# Kaggle Learn — notebooks and badges
+# Kaggle Learn — index
 
-Kaggle Learn courses, one folder each, with a notebook that runs top to bottom and checks its own numbers. The account these belong to is [kaggle.com/youssefahmed8908](https://www.kaggle.com/youssefahmed8908), which carries the **Learner** and **Python Coder** badges.
+One row per Kaggle Learn course, with the repository that holds its work. This repository is the index, not a second copy: each course has its own repository with the code, the run output and the certificate.
 
-| course | folder | notebook |
+Profile: [kaggle.com/youssefahmed8908](https://www.kaggle.com/youssefahmed8908) — badges **Learner** and **Python Coder** are shown there.
+
+| course | status | repository |
 | --- | --- | --- |
-| Python | [`python/`](python/README.md) | functions, lists, dicts, strings, comprehensions, errors |
-| Pandas | [`pandas/`](pandas/README.md) | selecting, missing values, group-by, pivot tables |
-| Intro to Machine Learning | [`intro-to-ml/`](intro-to-ml/README.md) | one tree, underfit, overfit, a forest |
-| Intermediate Machine Learning | [`intermediate-ml/`](intermediate-ml/README.md) | imputers, encoders, pipelines, cross-validation |
+| Python | completed | [kaggle-python](https://github.com/YoussefAxiom/kaggle-python) — a Titanic passenger report in plain Python, no pandas, no numpy |
+| Intro to Machine Learning | completed | [kaggle-intro-machine-learning](https://github.com/YoussefAxiom/kaggle-intro-machine-learning) — first model on the Titanic data, decision tree and random forest, scored on held-out rows |
+| Intermediate Machine Learning | completed | [kaggle-intermediate-machine-learning](https://github.com/YoussefAxiom/kaggle-intermediate-machine-learning) — pipelines, imputation, k-fold cross-validation and a deliberate leakage demo |
+| Pandas | in progress | no repository yet; one is created when the course is finished, so the index never points at a half-built repo |
 
-Status of every row, including what is finished and what is still in progress: [STATUS.md](STATUS.md).
-
-## Run it
-
-```bash
-pip install -r requirements.txt
-jupyter nbconvert --to notebook --execute --inplace python/notebook.ipynb
-```
-
-Swap the path for any other notebook. Each one executes in a few seconds and needs no data files: the tables are built inside the notebook from a fixed seed, so the numbers are the same on every machine.
-
-## Why the notebooks are written here rather than copied
-
-A course notebook that came with the course proves the course ran. A notebook written from the material, on data you build yourself, proves you can do it without the scaffolding. Each one ends its sections with `assert`, so a wrong result stops the notebook instead of printing a plausible number, and CI executes all four on every push.
+The exact status of every row, and what "completed" means here, is in [STATUS.md](STATUS.md).
 
 ---
 
-# كورسات Kaggle Learn — نوتبوكات وبادجات
+# كورسات Kaggle Learn — فهرس
 
-كورسات Kaggle Learn، فولدر لكل كورس، وكل فولدر فيه نوتبوك بيشتغل من أوله لآخره وبيتحقق من أرقامه بنفسه. الحساب اللي الكورسات دي عليه: [kaggle.com/youssefahmed8908](https://www.kaggle.com/youssefahmed8908)، وعليه بادج **Learner** وبادج **Python Coder**.
+صف لكل كورس من Kaggle Learn، مع الريبو اللي فيه شغله. الريبو ده فهرس، مش نسخة تانية: كل كورس ليه ريبو مستقل فيه الكود ومخرجات التشغيل والشهادة.
 
-| الكورس | الفولدر | النوتبوك |
+البروفايل: [kaggle.com/youssefahmed8908](https://www.kaggle.com/youssefahmed8908) — وعليه بادج **Learner** و**Python Coder**.
+
+| الكورس | الحالة | الريبو |
 | --- | --- | --- |
-| Python | [`python/`](python/README.md) | دوال، قوائم، قواميس، نصوص، comprehensions، أخطاء |
-| Pandas | [`pandas/`](pandas/README.md) | اختيار، قيم ناقصة، group-by، pivot tables |
-| Intro to Machine Learning | [`intro-to-ml/`](intro-to-ml/README.md) | شجرة واحدة، underfitting، overfitting، غابة |
-| Intermediate Machine Learning | [`intermediate-ml/`](intermediate-ml/README.md) | تعويض الناقص، ترميز، pipelines، cross-validation |
+| Python | مكتمل | [kaggle-python](https://github.com/YoussefAxiom/kaggle-python) |
+| Intro to Machine Learning | مكتمل | [kaggle-intro-machine-learning](https://github.com/YoussefAxiom/kaggle-intro-machine-learning) |
+| Intermediate Machine Learning | مكتمل | [kaggle-intermediate-machine-learning](https://github.com/YoussefAxiom/kaggle-intermediate-machine-learning) |
+| Pandas | شغال | مفيش ريبو لسه؛ بيتعمل أول ما الكورس يخلص، فالفهرس مايشاورش على ريبو نصّه مبني |
 
-حالة كل صف — إيه اللي خلص وإيه اللي لسه شغال — في [STATUS.md](STATUS.md).
-
-**التشغيل:**
-
-```bash
-pip install -r requirements.txt
-jupyter nbconvert --to notebook --execute --inplace python/notebook.ipynb
-```
-
-**ليه النوتبوكات مكتوبة هنا مش منقولة:** نوتبوك جاي مع الكورس يثبت إن الكورس اتشغّل؛ نوتبوك مكتوب من المادة على بيانات تبنيها بنفسك يثبت إنك تقدر تعملها من غير السقالة. كل نوتبوك بيقفل أقسامه بـ`assert`، فنتيجة غلط بتوقف النوتبوك بدل ما تطبع رقم يبان معقول، والـCI بيشغّل الأربعة مع كل push.
+حالة كل صف بالتفصيل، ومعنى "مكتمل" هنا، في [STATUS.md](STATUS.md).
