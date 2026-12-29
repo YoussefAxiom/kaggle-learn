@@ -24,5 +24,5 @@ It briefly did: four worked notebooks written for this repository. Three of them
 | --- | --- | --- |
 | Uploaded | done | this index plus three per-course repositories |
 | Explained | done | the README says what each course's repository actually contains |
-| Practiced | done | three courses finished with code, run output and certificate |
-| Mastered | **not claimed** | would need the Pandas course finished and a fourth project written without the course beside it |
+| Practiced | **not recorded** | the rule is that this level needs Youssef to have solved an exercise himself; nothing stored here is evidence of that |
+| Mastered | **not recorded** | needs evidence beyond the level above, and the cell stays empty without it |
