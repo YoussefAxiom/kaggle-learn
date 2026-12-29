@@ -7,24 +7,12 @@ on:
   workflow_dispatch:
 
 jobs:
-  notebooks:
+  index:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-          cache: pip
-      - name: Install
-        run: pip install -r requirements.txt
-      - name: Execute every notebook
-        run: |
-          set -e
-          for nb in python pandas intro-to-ml intermediate-ml; do
-            echo "::group::$nb"
-            jupyter nbconvert --to notebook --execute --inplace "$nb/notebook.ipynb"
-            echo "::endgroup::"
-          done
-      - name: The notebooks must not have changed shape while running
-        run: git diff --stat
+      - name: Every linked repository must resolve
+        run: python3 check_index.py
