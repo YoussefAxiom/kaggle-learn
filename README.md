@@ -13,6 +13,10 @@ Profile: [kaggle.com/youssefahmed8908](https://www.kaggle.com/youssefahmed8908) 
 
 The exact status of every row, and what "completed" means here, is in [STATUS.md](STATUS.md).
 
+## What CI checks
+
+This repository holds an index, not code, so its CI checks the one thing the index claims: that every repository it points at exists and that every course row is present. `python3 check_index.py` reads the links out of this README and STATUS.md and requests each one; a missing repository or a missing course row fails the build. It does not run notebooks, because there are none here - the code lives in the per-course repositories.
+
 ---
 
 # كورسات Kaggle Learn — فهرس
