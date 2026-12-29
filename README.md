@@ -9,7 +9,7 @@ Profile: [kaggle.com/youssefahmed8908](https://www.kaggle.com/youssefahmed8908) 
 | Python | completed | [kaggle-python](https://github.com/YoussefAxiom/kaggle-python) — a Titanic passenger report in plain Python, no pandas, no numpy |
 | Intro to Machine Learning | completed | [kaggle-intro-machine-learning](https://github.com/YoussefAxiom/kaggle-intro-machine-learning) — first model on the Titanic data, decision tree and random forest, scored on held-out rows |
 | Intermediate Machine Learning | completed | [kaggle-intermediate-machine-learning](https://github.com/YoussefAxiom/kaggle-intermediate-machine-learning) — pipelines, imputation, k-fold cross-validation and a deliberate leakage demo |
-| Pandas | in progress | no repository yet; one is created when the course is finished, so the index never points at a half-built repo |
+| Pandas | completed | [kaggle-pandas-walkthrough](https://github.com/YoussefAxiom/kaggle-pandas-walkthrough) — the six lessons as functions over a small CSV, with 7 tests |
 
 The exact status of every row, and what "completed" means here, is in [STATUS.md](STATUS.md).
 
@@ -30,7 +30,7 @@ This repository holds an index, not code, so its CI checks the one thing the ind
 | Python | مكتمل | [kaggle-python](https://github.com/YoussefAxiom/kaggle-python) |
 | Intro to Machine Learning | مكتمل | [kaggle-intro-machine-learning](https://github.com/YoussefAxiom/kaggle-intro-machine-learning) |
 | Intermediate Machine Learning | مكتمل | [kaggle-intermediate-machine-learning](https://github.com/YoussefAxiom/kaggle-intermediate-machine-learning) |
-| Pandas | شغال | مفيش ريبو لسه؛ بيتعمل أول ما الكورس يخلص، فالفهرس مايشاورش على ريبو نصّه مبني |
+| Pandas | مكتمل | [kaggle-pandas-walkthrough](https://github.com/YoussefAxiom/kaggle-pandas-walkthrough) — دروس الكورس الستة كدوال على ملف CSV صغير، مع ٧ اختبارات |
 
 حالة كل صف بالتفصيل، ومعنى "مكتمل" هنا، في [STATUS.md](STATUS.md).
 
